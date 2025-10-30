@@ -1,0 +1,33 @@
+[
+    {
+      "id": "1",
+      "title": "React Native",
+      "description": "Crée des applications mobiles performantes et modernes.",
+      "image": "https://reactnative.dev/img/tiny_logo.png"
+    },
+    {
+      "id": "2",
+      "title": "Expo",
+      "description": "Développe et teste sans effort grâce à Expo Go.",
+      "image": "https://avatars.githubusercontent.com/u/12504344?s=200&v=4"
+    },
+    {
+      "id": "3",
+      "title": "Flexbox",
+      "description": "Organise tes vues de manière fluide et réactive.",
+      "image": "https://cdn-icons-png.flaticon.com/512/5968/5968292.png"
+    },
+    {
+      "id": "4",
+      "title": "JavaScript",
+      "description": "Le cœur du développement web et mobile.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"
+    },
+    {
+      "id": "5",
+      "title": "UI Design",
+      "description": "Des interfaces épurées, élégantes et conviviales.",
+      "image": "https://cdn-icons-png.flaticon.com/512/1829/1829586.png"
+    }
+  ]
+  
